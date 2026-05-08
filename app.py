@@ -9,12 +9,10 @@ while(Flag):
     3.Multiplication 
     4.Divisiojn
     5.Power
+    6.floor
     6.Exit
     """)
     operator =int(input('Enter the option From above : '))
-
-    n1=int(input("Enter the first Number : "))
-    n2=int(input('Enter the second Number : '))
 
     if operator==1:
         print(add(n1,n2))
@@ -32,4 +30,8 @@ while(Flag):
 
     else:
         print('Please select valid option from above')
+
+    n1=int(input("Enter the first Number : "))
+    n2=int(input('Enter the second Number : '))
+
 
