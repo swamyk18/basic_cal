@@ -1,37 +1,45 @@
 from helper import *
+import streamlit as st
 
-Flag=True
-while(Flag):
-    print("""
-    select the operation to do on two numbers  
-    1.Addition 
-    2.Subtraction 
-    3.Multiplication 
-    4.Divisiojn
-    5.Power
-    6.floor
-    6.Exit
-    """)
-    operator =int(input('Enter the option From above : '))
 
-    if operator==1:
-        print(add(n1,n2))
-    elif operator ==2:
-        print(sub(n1,n2))
-    elif operator==3:
-        print(mul(n1,n2))
-    elif operator==4:
-        print(divide(n1,n2))
-    elif operator==5:
-        print(power(n1,n2))
-    elif operator==6:
-        Flag=False
-        break
+st.title("Calculator")
 
-    else:
-        print('Please select valid option from above')
 
-    n1=int(input("Enter the first Number : "))
-    n2=int(input('Enter the second Number : '))
+n1=st.number_input("Enter the first Number : ")
+n2=st.number_input("Enter the second Number : ") 
+st.write("""
+        select the operation to do on two numbers  
+        1.Addition 
+        2.Subtraction 
+        3.Multiplication 
+        4.Divisiojn
+        5.Power
+        6.floor
+""")
+operator =int(st.number_input('Enter the option From above : '))
+    # n1=int(input("Enter the first Number : "))
+    # n1=st.number_input("Enter the first Number : ")
+    # n2=int(input('Enter the second Number : '))
+       
+
+
+
+if operator==1:
+    st.write(add(n1,n2))
+elif operator ==2:
+    st.write(sub(n1,n2))
+elif operator==3:
+    st.write(mul(n1,n2))
+elif operator==4:
+    st.write(divide(n1,n2))
+elif operator==5:
+    st.write(power(n1,n2))
+elif operator==6:        
+    st.write(floor(n1,n2)) 
+else:
+    st.write('Please select valid option from above')
+        
+
+    
 
 
