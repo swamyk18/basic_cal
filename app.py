@@ -7,38 +7,25 @@ st.title("Calculator")
 
 n1=st.number_input("Enter the first Number : ")
 n2=st.number_input("Enter the second Number : ") 
-st.write("""
-        select the operation to do on two numbers  
-        1.Addition 
-        2.Subtraction 
-        3.Multiplication 
-        4.Divisiojn
-        5.Power
-        6.floor
-""")
-operator =int(st.number_input('Enter the option From above : '))
-    # n1=int(input("Enter the first Number : "))
-    # n1=st.number_input("Enter the first Number : ")
-    # n2=int(input('Enter the second Number : '))
-       
 
+operator = st.selectbox('operation',['Addition','Subtraction','Multiplication','Division','Power','Floor'])
 
-
-if operator==1:
-    st.write(add(n1,n2))
-elif operator ==2:
-    st.write(sub(n1,n2))
-elif operator==3:
-    st.write(mul(n1,n2))
-elif operator==4:
-    st.write(divide(n1,n2))
-elif operator==5:
-    st.write(power(n1,n2))
-elif operator==6:        
-    st.write(floor(n1,n2)) 
-else:
-    st.write('Please select valid option from above')
-        
+if st.button('show result'):
+    if operator == 'Addition':
+        st.write(add(n1,n2))
+    elif operator == 'Subtraction':
+        st.write(sub(n1,n2))
+    elif operator == 'Multiplication':
+        st.write(mul(n1,n2))
+    elif operator == 'Division':
+        st.write(divide(n1,n2))
+    elif operator == 'Power':
+        st.write(power(n1,n2))
+    elif operator == 'Floor':        
+        st.write(floor(n1,n2)) 
+    else:
+        st.write('Please select valid option from above')
+            
 
     
 
